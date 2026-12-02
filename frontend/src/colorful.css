@@ -1,0 +1,134 @@
+/* ========== BLUE & WHITE PROFESSIONAL THEME ========== */
+
+/* Animated gradient background for headers — professional blue */
+.animate-gradient-bg {
+  background: linear-gradient(-45deg, #dbeafe, #bfdbfe, #93c5fd, #2563eb);
+  background-size: 400% 400%;
+  animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Glass morphism effect — blue tinted glass */
+.glass {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.dark .glass {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Glowing border effect — blue glow */
+.glow-border {
+  position: relative;
+  border: none;
+  box-shadow: 0 0 0 1px var(--border), 0 0 20px color-mix(in oklch, var(--primary) 15%, transparent);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.glow-border:hover {
+  box-shadow: 0 0 0 1px var(--border), 0 0 30px color-mix(in oklch, var(--primary) 25%, transparent);
+  transform: translateY(-2px);
+}
+
+/* Professional status badges */
+.badge-success { background: #10b981; color: white; box-shadow: 0 2px 8px color-mix(in oklch, var(--color-success) 40%, transparent); }
+.badge-warning { background: #f59e0b; color: white; box-shadow: 0 2px 8px color-mix(in oklch, var(--color-warning) 40%, transparent); }
+.badge-info { background: #2563eb; color: white; box-shadow: 0 2px 8px color-mix(in oklch, var(--color-info) 40%, transparent); }
+.badge-destructive { background: #ef4444; color: white; box-shadow: 0 2px 8px color-mix(in oklch, var(--color-destructive) 40%, transparent); }
+
+/* Animated pulse glow — blue */
+.animate-pulse-glow { animation: pulseGlow 2s ease-in-out infinite; }
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 5px color-mix(in oklch, var(--primary) 30%, transparent); }
+  50% { box-shadow: 0 0 20px color-mix(in oklch, var(--primary) 50%, transparent); }
+}
+
+/* Professional metric card */
+.metric-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+.dark .metric-card { background: oklch(0.07 0.01 240); border-color: oklch(0.2 0.015 240); }
+.metric-card::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: var(--gradient-primary); opacity: 0; transition: opacity 0.3s ease;
+}
+.metric-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  border-color: color-mix(in oklch, var(--primary) 30%, var(--border));
+}
+.metric-card:hover::before { opacity: 1; }
+
+/* Professional severity indicators */
+.severity-critical { background: #ef4444; box-shadow: 0 0 15px color-mix(in oklch, var(--color-destructive) 50%, transparent); }
+.severity-high { background: #f59e0b; box-shadow: 0 0 15px color-mix(in oklch, var(--color-warning) 50%, transparent); }
+.severity-medium { background: #2563eb; box-shadow: 0 0 15px color-mix(in oklch, var(--color-info) 50%, transparent); }
+.severity-low { background: #10b981; box-shadow: 0 0 15px color-mix(in oklch, var(--color-success) 50%, transparent); }
+
+/* Corner accent — blue */
+.corner-accent::before, .corner-accent::after {
+  content: ""; position: absolute; width: 20px; height: 20px;
+  border: 2px solid var(--primary); opacity: 0.3; transition: opacity 0.3s ease;
+}
+
+/* Status indicator dot */
+.status-dot { width: 8px; height: 8px; border-radius: 50%; position: relative; }
+.status-dot::after {
+  content: ""; position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px;
+  border-radius: 50%; animation: statusPulse 2s ease-in-out infinite;
+}
+.status-dot-active { background: #10b981; }
+.status-dot-active::after { background: color-mix(in oklch, var(--color-success) 30%, transparent); }
+.status-dot-warning { background: #f59e0b; }
+.status-dot-warning::after { background: color-mix(in oklch, var(--color-warning) 30%, transparent); }
+.status-dot-error { background: #ef4444; }
+.status-dot-error::after { background: color-mix(in oklch, var(--color-destructive) 30%, transparent); }
+@keyframes statusPulse { 0%, 100% { transform: scale(1); opacity: 0.5; } 50% { transform: scale(2); opacity: 0; } }
+
+/* Section separator — blue gradient */
+.separator-colorful {
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--primary) 20%, #bfdbfe 50%, var(--primary) 80%, transparent 100%);
+  border: none; margin: 1.5rem 0;
+}
+
+/* Background with blue gradient blobs */
+.bg-particles { position: relative; overflow: hidden; }
+.bg-particles::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, color-mix(in oklch, var(--primary) 10%, transparent) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, color-mix(in oklch, #2563eb 8%, transparent) 0%, transparent 50%),
+    radial-gradient(circle at 50% 20%, color-mix(in oklch, #3b82f6 6%, transparent) 0%, transparent 40%);
+  pointer-events: none; z-index: 0;
+}
+
+/* Table row hover — blue tint */
+.table-row-colorful { transition: all 0.2s ease; }
+.table-row-colorful:hover {
+  background: linear-gradient(90deg, color-mix(in oklch, var(--primary) 8%, transparent), transparent 50%);
+  transform: scale(1.002);
+}
+
+/* Card with gradient header bar — blue */
+.card-gradient-header { position: relative; }
+.card-gradient-header::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: var(--gradient-primary); border-radius: var(--radius) var(--radius) 0 0;
+}
+.card-gradient-header > * { position: relative; z-index: 1; }

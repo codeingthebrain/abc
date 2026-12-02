@@ -1,0 +1,1911 @@
+{
+    "scan_time": "2026-11-24T11:03:09.935548",
+    "lhost": "10.184.36.62",
+    "target": "10.10.10.1/24",
+    "total_hosts": 256,
+    "hosts": [
+        {
+            "ip": "10.10.10.0",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.1",
+            "open_ports": 2,
+            "services": [
+                {
+                    "port": "7070",
+                    "protocol": "tcp",
+                    "service": "realserver",
+                    "product": "",
+                    "version": "",
+                    "cpe": "cpe:2.3:a:*:realserver:*:*:*:*:*:*:*:*",
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    },
+                    "status": "Vulnerability Not Found"
+                },
+                {
+                    "port": "8000",
+                    "protocol": "tcp",
+                    "service": "http-alt",
+                    "product": "Werkzeug/3.1.9 Python/3.12.3",
+                    "version": "",
+                    "cpe": "cpe:2.3:a:*:werkzeug/3.1.9_python/3.12.3:*:*:*:*:*:*:*:*",
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    },
+                    "status": "Vulnerability Not Found"
+                }
+            ],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.2",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.3",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.4",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.5",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.6",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.7",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.8",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.9",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.10",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.11",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.12",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.13",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.14",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.15",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.16",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.17",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.18",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.19",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.20",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.21",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.22",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.23",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.24",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.25",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.26",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.27",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.28",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.29",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.30",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.31",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.32",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.33",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.34",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.35",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.36",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.37",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.38",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.39",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.40",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.41",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.42",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.43",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.44",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.45",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.46",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.47",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.48",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.49",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.50",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.51",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.52",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.53",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.54",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.55",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.56",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.57",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.58",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.59",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.60",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.61",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.62",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.63",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.64",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.65",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.66",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.67",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.68",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.69",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.70",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.71",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.72",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.73",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.74",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.75",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.76",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.77",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.78",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.79",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.80",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.81",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.82",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.83",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.84",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.85",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.86",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.87",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.88",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.89",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.90",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.91",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.92",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.93",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.94",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.95",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.96",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.97",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.98",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.99",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.100",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.101",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "80",
+                    "protocol": "tcp",
+                    "service": "http",
+                    "product": "Apache httpd",
+                    "version": "2.4.41",
+                    "cpe": "cpe:/a:apache:http_server:2.4.41",
+                    "vulnerability": {
+                        "cve": "CVE-2026-59797",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59797"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.102",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "22",
+                    "protocol": "tcp",
+                    "service": "ssh",
+                    "product": "OpenSSH",
+                    "version": "9.2p1",
+                    "cpe": "cpe:/a:openbsd:openssh:9.2p1",
+                    "vulnerability": {
+                        "cve": "CVE-2023-38408",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2023-38408"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.103",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "80",
+                    "protocol": "tcp",
+                    "service": "http",
+                    "product": "Apache httpd",
+                    "version": "2.4.41",
+                    "cpe": "cpe:/a:apache:http_server:2.4.41",
+                    "vulnerability": {
+                        "cve": "CVE-2026-59797",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59797"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.104",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "22",
+                    "protocol": "tcp",
+                    "service": "ssh",
+                    "product": "OpenSSH",
+                    "version": "9.2p1",
+                    "cpe": "cpe:/a:openbsd:openssh:9.2p1",
+                    "vulnerability": {
+                        "cve": "CVE-2023-38408",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2023-38408"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.105",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "21",
+                    "protocol": "tcp",
+                    "service": "ftp",
+                    "product": "vsftpd",
+                    "version": "2.3.4",
+                    "cpe": "cpe:/a:vsftpd:vsftpd:2.3.4",
+                    "vulnerability": {
+                        "cve": "CVE-2011-2523",
+                        "cvss": 10.0,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2011-2523"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.106",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "22",
+                    "protocol": "tcp",
+                    "service": "ssh",
+                    "product": "OpenSSH",
+                    "version": "9.2p1",
+                    "cpe": "cpe:/a:openbsd:openssh:9.2p1",
+                    "vulnerability": {
+                        "cve": "CVE-2023-38408",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2023-38408"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.107",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "80",
+                    "protocol": "tcp",
+                    "service": "http",
+                    "product": "Apache httpd",
+                    "version": "2.4.41",
+                    "cpe": "cpe:/a:apache:http_server:2.4.41",
+                    "vulnerability": {
+                        "cve": "CVE-2026-59797",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59797"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.108",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "22",
+                    "protocol": "tcp",
+                    "service": "ssh",
+                    "product": "OpenSSH",
+                    "version": "9.2p1",
+                    "cpe": "cpe:/a:openbsd:openssh:9.2p1",
+                    "vulnerability": {
+                        "cve": "CVE-2023-38408",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2023-38408"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.109",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "21",
+                    "protocol": "tcp",
+                    "service": "ftp",
+                    "product": "vsftpd",
+                    "version": "2.3.4",
+                    "cpe": "cpe:/a:vsftpd:vsftpd:2.3.4",
+                    "vulnerability": {
+                        "cve": "CVE-2011-2523",
+                        "cvss": 10.0,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2011-2523"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.110",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "22",
+                    "protocol": "tcp",
+                    "service": "ssh",
+                    "product": "OpenSSH",
+                    "version": "9.2p1",
+                    "cpe": "cpe:/a:openbsd:openssh:9.2p1",
+                    "vulnerability": {
+                        "cve": "CVE-2023-38408",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2023-38408"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.111",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "80",
+                    "protocol": "tcp",
+                    "service": "http",
+                    "product": "Apache httpd",
+                    "version": "2.4.41",
+                    "cpe": "cpe:/a:apache:http_server:2.4.41",
+                    "vulnerability": {
+                        "cve": "CVE-2026-59797",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59797"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.112",
+            "open_ports": 2,
+            "services": [
+                {
+                    "port": "139",
+                    "protocol": "tcp",
+                    "service": "netbios-ssn",
+                    "product": "Samba smbd",
+                    "version": "4.6.2",
+                    "cpe": "cpe:/a:samba:samba:4.6.2",
+                    "vulnerability": {
+                        "cve": "CVE-2025-10230",
+                        "cvss": 10.0,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-10230"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                },
+                {
+                    "port": "445",
+                    "protocol": "tcp",
+                    "service": "netbios-ssn",
+                    "product": "Samba smbd",
+                    "version": "4.6.2",
+                    "cpe": "cpe:/a:samba:samba:4.6.2",
+                    "vulnerability": {
+                        "cve": "CVE-2025-10230",
+                        "cvss": 10.0,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-10230"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 2
+        },
+        {
+            "ip": "10.10.10.113",
+            "open_ports": 2,
+            "services": [
+                {
+                    "port": "139",
+                    "protocol": "tcp",
+                    "service": "netbios-ssn",
+                    "product": "Samba smbd",
+                    "version": "4.6.2",
+                    "cpe": "cpe:/a:samba:samba:4.6.2",
+                    "vulnerability": {
+                        "cve": "CVE-2025-10230",
+                        "cvss": 10.0,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-10230"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                },
+                {
+                    "port": "445",
+                    "protocol": "tcp",
+                    "service": "netbios-ssn",
+                    "product": "Samba smbd",
+                    "version": "4.6.2",
+                    "cpe": "cpe:/a:samba:samba:4.6.2",
+                    "vulnerability": {
+                        "cve": "CVE-2025-10230",
+                        "cvss": 10.0,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-10230"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 2
+        },
+        {
+            "ip": "10.10.10.114",
+            "open_ports": 2,
+            "services": [
+                {
+                    "port": "139",
+                    "protocol": "tcp",
+                    "service": "netbios-ssn",
+                    "product": "Samba smbd",
+                    "version": "4.6.2",
+                    "cpe": "cpe:/a:samba:samba:4.6.2",
+                    "vulnerability": {
+                        "cve": "CVE-2025-10230",
+                        "cvss": 10.0,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-10230"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                },
+                {
+                    "port": "445",
+                    "protocol": "tcp",
+                    "service": "netbios-ssn",
+                    "product": "Samba smbd",
+                    "version": "4.6.2",
+                    "cpe": "cpe:/a:samba:samba:4.6.2",
+                    "vulnerability": {
+                        "cve": "CVE-2025-10230",
+                        "cvss": 10.0,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2025-10230"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 2
+        },
+        {
+            "ip": "10.10.10.115",
+            "open_ports": 1,
+            "services": [
+                {
+                    "port": "80",
+                    "protocol": "tcp",
+                    "service": "http",
+                    "product": "Apache httpd",
+                    "version": "2.4.41",
+                    "cpe": "cpe:/a:apache:http_server:2.4.41",
+                    "vulnerability": {
+                        "cve": "CVE-2026-59797",
+                        "cvss": 9.8,
+                        "severity": "CRITICAL",
+                        "nvd_link": "https://nvd.nist.gov/vuln/detail/CVE-2026-59797"
+                    },
+                    "mitre_attack": {
+                        "tactic": "Reconnaissance",
+                        "tactic_id": "TA0043"
+                    }
+                }
+            ],
+            "vulnerabilities": 1
+        },
+        {
+            "ip": "10.10.10.116",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.117",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.118",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.119",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.120",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.121",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.122",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.123",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.124",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.125",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.126",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.127",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.128",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.129",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.130",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.131",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.132",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.133",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.134",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.135",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.136",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.137",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.138",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.139",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.140",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.141",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.142",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.143",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.144",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.145",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.146",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.147",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.148",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.149",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.150",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.151",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.152",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.153",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.154",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.155",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.156",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.157",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.158",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.159",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.160",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.161",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.162",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.163",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.164",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.165",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.166",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.167",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.168",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.169",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.170",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.171",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.172",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.173",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.174",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.175",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.176",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.177",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.178",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.179",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.180",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.181",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.182",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.183",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.184",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.185",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.186",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.187",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.188",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.189",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.190",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.191",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.192",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.193",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.194",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.195",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.196",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.197",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.198",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.199",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.200",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.201",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.202",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.203",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.204",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.205",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.206",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.207",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.208",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.209",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.210",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.211",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.212",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.213",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.214",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.215",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.216",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.217",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.218",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.219",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.220",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.221",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.222",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.223",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.224",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.225",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.226",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.227",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.228",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.229",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.230",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.231",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.232",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.233",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.234",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.235",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.236",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.237",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.238",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.239",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.240",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.241",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.242",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.243",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.244",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.245",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.246",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.247",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.248",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.249",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.250",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.251",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.252",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.253",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.254",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        },
+        {
+            "ip": "10.10.10.255",
+            "open_ports": 0,
+            "services": [],
+            "vulnerabilities": 0
+        }
+    ],
+    "lport": "4444"
+}

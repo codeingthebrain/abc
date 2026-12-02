@@ -1,0 +1,37 @@
+[
+  {
+    "timestamp": "2026-11-24T05:16:28.649413+00:00",
+    "alert_type": "DATA_EXFILTRATION",
+    "message": "ALERT [Exfil] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.102]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.102"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:28.649413+00:00",
+    "alert_type": "DATA_EXFILTRATION",
+    "message": "ALERT [Exfil] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.103]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.103"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:28.649413+00:00",
+    "alert_type": "DATA_EXFILTRATION",
+    "message": "ALERT [Exfil] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.101]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.101"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:28.649413+00:00",
+    "alert_type": "DATA_EXFILTRATION",
+    "message": "ALERT [Exfil] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.105]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.105"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:28.649413+00:00",
+    "alert_type": "DATA_EXFILTRATION",
+    "message": "ALERT [Exfil] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.104]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.104"
+  }
+]

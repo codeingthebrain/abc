@@ -1,0 +1,44 @@
+[
+  {
+    "timestamp": "2026-11-24T05:16:29.240585+00:00",
+    "alert_type": "BOTNET",
+    "message": "ALERT [Bonet] attacker_ip: [224.0.0.251] host_compromised: [10.10.10.1]",
+    "attacker_ip": "224.0.0.251",
+    "host_compromised": "10.10.10.1"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:29.240887+00:00",
+    "alert_type": "BOTNET",
+    "message": "ALERT [Bonet] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.105]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.105"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:29.241009+00:00",
+    "alert_type": "BOTNET",
+    "message": "ALERT [Bonet] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.103]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.103"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:29.241074+00:00",
+    "alert_type": "BOTNET",
+    "message": "ALERT [Bonet] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.101]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.101"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:29.247242+00:00",
+    "alert_type": "BOTNET",
+    "message": "ALERT [Bonet] attacker_ip: [239.255.255.250] host_compromised: [10.10.10.1]",
+    "attacker_ip": "239.255.255.250",
+    "host_compromised": "10.10.10.1"
+  },
+  {
+    "timestamp": "2026-11-24T05:16:29.249047+00:00",
+    "alert_type": "BOTNET",
+    "message": "ALERT [Bonet] attacker_ip: [10.10.10.1] host_compromised: [10.10.10.102]",
+    "attacker_ip": "10.10.10.1",
+    "host_compromised": "10.10.10.102"
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-11-24T05:16:44.521020+00:00",
+  "ground_dir": "/home/boss/Desktop/IDS_NEW/systems/Red-Team/ground",
+  "processed_dir": "/home/boss/Desktop/IDS_NEW/systems/ML/processed",
+  "results": [
+    {
+      "name": "botnet",
+      "tp": 4,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1": 0.8,
+      "pred_count": 5,
+      "gt_count": 5,
+      "gt_file": "botnet.csv",
+      "pred_file": "botnet-predictions.csv"
+    },
+    {
+      "name": "c2",
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091,
+      "pred_count": 5,
+      "gt_count": 6,
+      "gt_file": "c2.csv",
+      "pred_file": "c2-predictions.csv"
+    },
+    {
+      "name": "lateral",
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091,
+      "pred_count": 5,
+      "gt_count": 6,
+      "gt_file": "lateral.csv",
+      "pred_file": "lateral-movement-predictions.csv"
+    },
+    {
+      "name": "portscan",
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091,
+      "pred_count": 5,
+      "gt_count": 6,
+      "gt_file": "portscan.csv",
+      "pred_file": "port-scan-predictions.csv"
+    },
+    {
+      "name": "ssh",
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1": 0.9091,
+      "pred_count": 5,
+      "gt_count": 6,
+      "gt_file": "ssh.csv",
+      "pred_file": "ssh-brute-force-predictions.csv"
+    }
+  ]
+}

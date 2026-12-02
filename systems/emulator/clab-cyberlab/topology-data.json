@@ -1,0 +1,610 @@
+{
+  "name": "cyberlab",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "cyberlab-mgmt",
+        "bridge": "br-e07fdff74c6e",
+        "ipv4-subnet": "10.10.10.0/24",
+        "ipv4-gw": "10.10.10.1",
+        "ipv6-gw": "fe80::80e8:94ff:fe3b:4738",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "host1": {
+      "index": "0",
+      "shortname": "host1",
+      "longname": "clab-cyberlab-host1",
+      "fqdn": "host1.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host1",
+      "kind": "linux",
+      "image": "vuln-web",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.101",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host1",
+        "clab-node-longname": "clab-cyberlab-host1",
+        "clab-node-name": "host1",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host10": {
+      "index": "1",
+      "shortname": "host10",
+      "longname": "clab-cyberlab-host10",
+      "fqdn": "host10.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host10",
+      "kind": "linux",
+      "image": "vuln-ssh",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.110",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host10",
+        "clab-node-longname": "clab-cyberlab-host10",
+        "clab-node-name": "host10",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host11": {
+      "index": "2",
+      "shortname": "host11",
+      "longname": "clab-cyberlab-host11",
+      "fqdn": "host11.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host11",
+      "kind": "linux",
+      "image": "vuln-web",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.111",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host11",
+        "clab-node-longname": "clab-cyberlab-host11",
+        "clab-node-name": "host11",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host12": {
+      "index": "3",
+      "shortname": "host12",
+      "longname": "clab-cyberlab-host12",
+      "fqdn": "host12.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host12",
+      "kind": "linux",
+      "image": "vuln-smbd",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.112",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host12",
+        "clab-node-longname": "clab-cyberlab-host12",
+        "clab-node-name": "host12",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 139,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 445,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host13": {
+      "index": "4",
+      "shortname": "host13",
+      "longname": "clab-cyberlab-host13",
+      "fqdn": "host13.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host13",
+      "kind": "linux",
+      "image": "vuln-smbd",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.113",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host13",
+        "clab-node-longname": "clab-cyberlab-host13",
+        "clab-node-name": "host13",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 139,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 445,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host14": {
+      "index": "5",
+      "shortname": "host14",
+      "longname": "clab-cyberlab-host14",
+      "fqdn": "host14.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host14",
+      "kind": "linux",
+      "image": "vuln-smbd",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.114",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host14",
+        "clab-node-longname": "clab-cyberlab-host14",
+        "clab-node-name": "host14",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 139,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 445,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host15": {
+      "index": "6",
+      "shortname": "host15",
+      "longname": "clab-cyberlab-host15",
+      "fqdn": "host15.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host15",
+      "kind": "linux",
+      "image": "vuln-web",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.115",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host15",
+        "clab-node-longname": "clab-cyberlab-host15",
+        "clab-node-name": "host15",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host2": {
+      "index": "7",
+      "shortname": "host2",
+      "longname": "clab-cyberlab-host2",
+      "fqdn": "host2.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host2",
+      "kind": "linux",
+      "image": "vuln-ssh",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.102",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host2",
+        "clab-node-longname": "clab-cyberlab-host2",
+        "clab-node-name": "host2",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host3": {
+      "index": "8",
+      "shortname": "host3",
+      "longname": "clab-cyberlab-host3",
+      "fqdn": "host3.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host3",
+      "kind": "linux",
+      "image": "vuln-web",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.103",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host3",
+        "clab-node-longname": "clab-cyberlab-host3",
+        "clab-node-name": "host3",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host4": {
+      "index": "9",
+      "shortname": "host4",
+      "longname": "clab-cyberlab-host4",
+      "fqdn": "host4.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host4",
+      "kind": "linux",
+      "image": "vuln-ssh",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.104",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host4",
+        "clab-node-longname": "clab-cyberlab-host4",
+        "clab-node-name": "host4",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host5": {
+      "index": "10",
+      "shortname": "host5",
+      "longname": "clab-cyberlab-host5",
+      "fqdn": "host5.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host5",
+      "kind": "linux",
+      "image": "vuln-ftp",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.105",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host5",
+        "clab-node-longname": "clab-cyberlab-host5",
+        "clab-node-name": "host5",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 21,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 6200,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host6": {
+      "index": "11",
+      "shortname": "host6",
+      "longname": "clab-cyberlab-host6",
+      "fqdn": "host6.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host6",
+      "kind": "linux",
+      "image": "vuln-ssh",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.106",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host6",
+        "clab-node-longname": "clab-cyberlab-host6",
+        "clab-node-name": "host6",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host7": {
+      "index": "12",
+      "shortname": "host7",
+      "longname": "clab-cyberlab-host7",
+      "fqdn": "host7.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host7",
+      "kind": "linux",
+      "image": "vuln-web",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.107",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host7",
+        "clab-node-longname": "clab-cyberlab-host7",
+        "clab-node-name": "host7",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 80,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host8": {
+      "index": "13",
+      "shortname": "host8",
+      "longname": "clab-cyberlab-host8",
+      "fqdn": "host8.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host8",
+      "kind": "linux",
+      "image": "vuln-ssh",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.108",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host8",
+        "clab-node-longname": "clab-cyberlab-host8",
+        "clab-node-name": "host8",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "host9": {
+      "index": "14",
+      "shortname": "host9",
+      "longname": "clab-cyberlab-host9",
+      "fqdn": "host9.cyberlab.io",
+      "group": "",
+      "labdir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host9",
+      "kind": "linux",
+      "image": "vuln-ftp",
+      "mgmt-net": "cyberlab-mgmt",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "10.10.10.109",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-e07fdff74c6e",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/boss/Desktop/IDS_NEW/systems/emulator/clab-cyberlab/host9",
+        "clab-node-longname": "clab-cyberlab-host9",
+        "clab-node-name": "host9",
+        "clab-node-type": "",
+        "clab-owner": "boss",
+        "clab-topo-file": "/home/boss/Desktop/IDS_NEW/systems/emulator/lab.clab.yml",
+        "containerlab": "cyberlab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 21,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 6200,
+          "protocol": "tcp"
+        }
+      ]
+    }
+  },
+  "links": [
+  ]
+}

@@ -1,0 +1,1 @@
+              <span className="ml-2 flex h-2.5 w-2.5 items-center justify-center rounded-full bg-primary animate-pulse-glow" />
